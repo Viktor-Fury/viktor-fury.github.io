@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Margin privacy policy</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <nav><a href="/margin/">← Margin</a></nav>
+  <h1>Privacy policy</h1>
+  <p class="meta">Margin for iPhone and iPad · Effective 2 December 2026</p>
+
+  <p>Margin is a personal app built for a single user. It has no servers, accounts, advertising, analytics or crash reporting of its own. Everything it handles stays on your device or goes directly between your device and the services you connect: GitHub and Google Calendar.</p>
+
+  <h2>What Margin accesses</h2>
+  <ul>
+    <li><strong>Your GitHub repository.</strong> With a personal access token you create and paste in, Margin reads and writes the Markdown files of the one repository you connect. It talks only to <code>api.github.com</code>.</li>
+    <li><strong>Your Google Calendar.</strong> When you sign in with Google, Margin asks for two permissions:
+      <ul>
+        <li><code>calendar.readonly</code> — to list your calendars (names, colours, whether you can edit them);</li>
+        <li><code>calendar.events</code> — to show your events and to create, change and delete events when you ask it to.</li>
+      </ul>
+      Margin reads each event’s title, time, location, description, recurrence and links. It does <strong>not</strong> request event guests (attendees), organisers or creators, and it sends every change with notifications turned off, so it never emails anyone on your behalf. It cannot change your calendar settings or sharing.</li>
+  </ul>
+
+  <h2>Where your data is kept</h2>
+  <ul>
+    <li>A copy of your notes and calendar events is stored on your device, inside Margin’s app container, so the app works quickly and offline.</li>
+    <li>Your GitHub token and your Google sign-in (refresh token) are stored only in the iOS Keychain on that device, and are never synced to other devices.</li>
+    <li>Nothing is sent to the developer or to any third party. No data is sold, shared, or used for advertising, and none is used to train AI or machine-learning models.</li>
+  </ul>
+
+  <h2>Google user data</h2>
+  <p>Margin’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google Calendar data is used only to show and edit your own calendar inside the app, and to link events to your own notes when you ask it to.</p>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li><strong>Disconnect Google Calendar</strong> in Margin (Calendar → Calendars) to remove the sign-in and every cached event from the device. You can also revoke Margin’s access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Disconnect GitHub</strong> in Margin to remove the token and the local copy of your notes. Revoke the token itself at <a href="https://github.com/settings/personal-access-tokens">github.com/settings/personal-access-tokens</a>.</li>
+    <li>Deleting the app removes everything it stored on the device.</li>
+  </ul>
+  <p>Disconnecting never changes anything in your GitHub repository or your Google Calendar.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <footer>Contact: <a href="https://github.com/Viktor-Fury">github.com/Viktor-Fury</a></footer>
+</main>
+</body>
+</html>
